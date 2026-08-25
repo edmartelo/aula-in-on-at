@@ -6,12 +6,12 @@ const steps = [
   <p>Antes de entrar em detalhes, memorize esta lógica. As três preposições descrevem o quão "grande" ou "exato" é o espaço de tempo ou lugar do qual você está falando.</p>
 `},
 { type: "block", html: `
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Preposição</th><th>Ideia central</th><th>Usada para (tempo)</th><th>Usada para (lugar)</th></tr>
     <tr><td><span class="tag-in">IN</span></td><td>Dentro de</td><td>Meses, anos, estações, períodos do dia</td><td>Países, cidades, espaços fechados</td></tr>
     <tr><td><span class="tag-on">ON</span></td><td>Em cima de / um dia específico</td><td>Dias da semana, datas específicas</td><td>Superfícies (mesa, parede, chão)</td></tr>
     <tr><td><span class="tag-at">AT</span></td><td>Ponto exato</td><td>Horários exatos, night (exceção)</td><td>Endereços exatos, eventos, lugares específicos</td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", html: `
   <div class="box example-box">
@@ -29,14 +29,14 @@ const steps = [
 `},
 { type: "block", section: "in", html: `
   <h3>2.1 IN com tempo</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Uso</th><th>Exemplo</th></tr>
     <tr><td>Meses</td><td><i>in December, in January, in August</i></td></tr>
     <tr><td>Anos</td><td><i>in 2026, in 1998</i></td></tr>
     <tr><td>Estações do ano</td><td><i>in (the) summer, in (the) winter</i></td></tr>
     <tr><td>Séculos / décadas</td><td><i>in the 21st century, in the 90s</i></td></tr>
     <tr><td>Períodos do dia (exceto night)</td><td><i>in the morning, in the afternoon, in the evening</i></td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", section: "in", html: `
   <div class="box note">
@@ -66,13 +66,13 @@ const steps = [
 `},
 { type: "block", section: "on", html: `
   <h3>3.1 ON com tempo — dias e datas</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Uso</th><th>Exemplo</th></tr>
     <tr><td>Dias da semana</td><td><i>on Monday, on Tuesday, on Friday</i></td></tr>
     <tr><td>Datas específicas</td><td><i>on August 25th, on my birthday</i></td></tr>
     <tr><td>Dia + parte do dia</td><td><i>on Friday morning, on Monday night</i></td></tr>
     <tr><td>Dias especiais</td><td><i>on Christmas Day, on Throwback Thursday</i></td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", section: "on", html: `
   <div class="error-box">
@@ -105,13 +105,13 @@ const steps = [
 { type: "block", section: "at", html: `
   <h2>4. AT — o ponto exato</h2>
   <p><span class="tag-at">AT</span> é usado para o ponto mais específico possível — um horário exato no relógio, um endereço exato, ou um evento pontual. Também é a exceção que todo brasileiro erra: <b>at night</b>.</p>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Uso</th><th>Exemplo</th></tr>
     <tr><td>Horário exato</td><td><i>at 7 o'clock, at 9:30am, at noon, at midnight</i></td></tr>
     <tr><td>Período do dia (exceção)</td><td><i>at night</i></td></tr>
     <tr><td>Endereço / local exato</td><td><i>at 221B Baker Street, at the door, at the corner</i></td></tr>
     <tr><td>Eventos pontuais</td><td><i>at the party, at the meeting, at the airport (check-in)</i></td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", section: "at", html: `
   <div class="error-box">
@@ -124,7 +124,7 @@ const steps = [
 { type: "block", html: `
   <h2>5. Vocabulário essencial usado nas regras acima</h2>
   <h3>5.1 Dias da semana (usam <span class="tag-on">ON</span>)</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Português</th><th>Inglês</th></tr>
     <tr><td>Segunda-feira</td><td>Monday</td></tr>
     <tr><td>Terça-feira</td><td>Tuesday</td></tr>
@@ -133,12 +133,12 @@ const steps = [
     <tr><td>Sexta-feira</td><td>Friday</td></tr>
     <tr><td>Sábado</td><td>Saturday</td></tr>
     <tr><td>Domingo</td><td>Sunday</td></tr>
-  </table>
+  </table></div>
   <p style="font-size:0.85rem; color:var(--muted)">Abreviações comuns: Mon, Tue, Wed, Thu, Fri, Sat, Sun.</p>
 `},
 { type: "block", html: `
   <h3>5.2 Meses (usam <span class="tag-in">IN</span>, exceto quando vêm com o dia → <span class="tag-on">ON</span>)</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Abrev.</th><th>Inglês</th><th>Abrev.</th><th>Inglês</th></tr>
     <tr><td>Jan</td><td>January</td><td>Jul</td><td>July</td></tr>
     <tr><td>Feb</td><td>February</td><td>Aug</td><td>August</td></tr>
@@ -146,27 +146,27 @@ const steps = [
     <tr><td>Apr</td><td>April</td><td>Oct</td><td>October</td></tr>
     <tr><td>May</td><td>May</td><td>Nov</td><td>November</td></tr>
     <tr><td>Jun</td><td>June</td><td>Dec</td><td>December</td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", html: `
   <h3>5.3 Estações do ano (usam <span class="tag-in">IN</span>)</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Português</th><th>Inglês</th></tr>
     <tr><td>Primavera</td><td>Spring</td></tr>
     <tr><td>Verão</td><td>Summer</td></tr>
     <tr><td>Outono</td><td>Autumn / Fall</td></tr>
     <tr><td>Inverno</td><td>Winter</td></tr>
-  </table>
+  </table></div>
 `},
 { type: "block", html: `
   <h3>5.4 Períodos do dia</h3>
-  <table class="rule-table">
+  <div class="table-wrap"><table class="rule-table">
     <tr><th>Português</th><th>Inglês</th><th>Preposição</th></tr>
     <tr><td>Manhã</td><td>Morning</td><td><span class="tag-in">in the morning</span></td></tr>
     <tr><td>Tarde</td><td>Afternoon</td><td><span class="tag-in">in the afternoon</span></td></tr>
     <tr><td>Noite (início/social)</td><td>Evening</td><td><span class="tag-in">in the evening</span></td></tr>
     <tr><td>Noite (madrugada/dormir)</td><td>Night</td><td><span class="tag-at">at night</span> (exceção!)</td></tr>
-  </table>
+  </table></div>
 `},
 
 // ---- 6. Erros comuns ----
