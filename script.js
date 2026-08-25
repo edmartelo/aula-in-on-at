@@ -75,8 +75,12 @@ const steps = [
   </table>
 `},
 { type: "block", section: "on", html: `
+  <div class="error-box">
+    <div class="error-row"><span class="error-label">✗</span>In August 25th, on Tuesday, we will have a special class.</div>
+    <div class="ok-row"><span class="error-label">✔</span>On August 25th, on Tuesday, we will have a special class.</div>
+  </div>
   <div class="box note">
-    In August 25th, on Tuesday, we will have a special class. → repare: o mês (August) usa <span class="tag-in">IN</span>, mas quando a data fica completa e específica (dia 25), a preposição passa para <span class="tag-on">ON</span>: "on August 25th".
+    Repare: o mês sozinho (August) usa <span class="tag-in">IN</span>, mas quando a data fica completa e específica (dia 25), a preposição passa para <span class="tag-on">ON</span>: "on August 25th".
   </div>
   <p class="example">I was born <b>on</b> Friday.</p>
   <p class="example">We will have a special class <b>on</b> August 25th, <b>on</b> Tuesday.</p>
